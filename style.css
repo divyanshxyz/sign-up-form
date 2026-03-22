@@ -1,0 +1,168 @@
+@font-face {
+    font-family: 'norseregular';
+    src: url('fonts/norse-webfont.woff2') format('woff2'),
+         url('fonts/norse-webfont.woff2') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'norsebold';
+    src: url('fonts/norse-bold-webfont.woff2') format('woff2'),
+         url('fonts/norse-bold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+body {
+    margin: 0px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    --container-padding: 36px;
+
+}
+
+.left {
+    position: relative;
+}
+
+.bg-img {
+    height: 100vh;
+    position: relative;
+    top: 0px;
+    left: 0px;
+    display: block; 
+    /* width: auto;     */
+}
+
+.aura-logo {
+    height: 120px;
+}
+
+.logo-element {
+    display: flex;
+    width: 100%;
+    height: 150px;
+    position: absolute;
+    top: 200px;
+    z-index: 1;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.photo-credit {
+    position: absolute;
+    bottom: 12px;
+    left: 30%;
+    color: rgba(255, 255, 255, 0.5);
+    justify-content: center;
+    font-size: smaller;
+}
+
+.photo-credit a {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.5);
+    font-weight: bold;
+}
+
+#aura-text {
+    font-family: "norsebold";
+    color: white;
+    font-size: 80px;
+    align-items: center;
+}
+
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+
+.form-div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: left;
+    justify-content: center;
+    background-color: #f3f5f1;
+    flex: 1;
+}
+
+.right-upper-text {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 28px;
+    font-weight: bold;
+    padding: var(--container-padding);
+}
+
+.form-container {
+  font-family: 'Inter', sans-serif; 
+  padding: var(--container-padding) var(--container-padding);
+  background-color: white;
+  box-shadow: 0px 5px 10px 0px rgba(0,0,0,0.3);
+}
+.form-container h2 {
+    margin-top: 0px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 120px;
+    row-gap: 15px;
+    width: 600px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #4b5563;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.form-group input {
+    border-radius: 4px;
+    height: 24px;
+    border: 2px solid #E5E7EB;
+    outline: none;
+    padding: 4px;
+}
+
+.form-group input:focus {
+    border: 2px solid blue;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.form-group input[type="password"]:invalid {
+    border: 2px solid red;
+}
+
+button {
+    color: white;
+    background-color: #596D48;
+    border: 0px;
+    padding: 15px 50px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.button-div {
+    font-weight: 600;
+    padding: var(--container-padding);
+}
+
+.button-div > div > a {
+    color: #596D48;
+    text-decoration: none;
+}
+

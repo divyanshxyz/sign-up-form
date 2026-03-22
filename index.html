@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Aura Creative Community</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="page">
+        <div class="left">
+                <img class="bg-img" src="images/halie-west-25xggax4bSA-unsplash.jpg" alt="Green botanical background">
+                <div class="logo-element">
+                    <img class="aura-logo" src="images/odin-lined.png" alt="Aura Logo">
+                    <div id="aura-text">AURA</div>
+                </div>
+                <div class="photo-credit">Photo by <a href="https://unsplash.com/@haliewestphoto" target="_blank" rel="noopener noreferrer">Halie West</a> on <a href="https://unsplash.com/" target="_blank" rel="noopener noreferrer">Unsplash</a></div>
+        </div>
+
+        <div class="form-div">
+            <div class="right-upper-text">
+                Join a global community of over 50,000 creators sharing their unique perspectives.
+                Capture beauty, find daily inspiration, and build a professional portfolio that stands out.
+                <br> Sign up <em>today</em> to unlock your creative potential.
+            </div>
+            <div class="form-container">
+                <h2>Create your account</h2>
+                <form id="myForm">
+                    <div class="form-group">
+                        <label for="first-name">FIRST NAME</label>
+                        <input type="text" id="first-name" placeholder="e.g. Jane">
+                    </div>
+                    <div class="form-group">
+                        <label for="last-name">LAST NAME</label>
+                        <input type="text" id="last-name" placeholder="e.g. Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">EMAIL ADDRESS</label>
+                        <input type="email" id="email" placeholder="jane.doe@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone-numer">PHONE NUMBER</label>
+                        <input type="tel" id="phone-numer" placeholder="+91 91234 56789">
+                    </div>
+                    <div class="form-group">
+                        <label for="password">PASSWORD</label>
+                        <input type="password" id="password" required
+                            pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\w]).{8,}$"
+                            title="Must be at least 8 characters, with uppercase, lowercase, number, and special character.">
+                    </div>
+                    <div class="form-group">
+                        <label for="confirm-password">CONFIRM PASSWORD</label>
+                        <input type="password" id="confirm-password" required>
+                    </div>
+                </form>
+            </div>
+            <div class="button-div">
+                <button type="submit" form="myForm">Create Account</button>
+                <div>
+                    Already a member? <a href="/login" rel="noreferrer noopener">Log in</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
